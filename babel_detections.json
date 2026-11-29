@@ -808,5 +808,14 @@
     "priority": "high",
     "detected_at": "2026-11-18T23:42:39Z",
     "analyzed": false
+  },
+  {
+    "url": "https://www.armed-services.senate.gov/hearings/to-consider-the-nominations-of-lieutenant-general-patrick-d-frank-usa-to-be-general-and-commander-united-states-northern-command/commander-north-american-aerospace-defense-command-and-lieutenant-general-david-n-miller-jr-ussf-to-be-general-and-commander-united-states-space-command",
+    "text": "To consider the nominations of: Lieutenant General Patrick D. Frank, USA to be general and Commander, United States Northern Command/Commander, North American Aerospace Defense Command; and Lieutenant General David N. Miller, Jr., USSF to be general and Commander, United States Space Command",
+    "source_name": "Senate Armed Services Committee \u2014 Hearings",
+    "source_url": "https://www.armed-services.senate.gov/hearings",
+    "priority": "high",
+    "detected_at": "2026-11-29T23:30:35Z",
+    "analyzed": false
   }
 ]
