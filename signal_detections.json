@@ -1,21 +1,5 @@
 [
   {
-    "url": "https://nitter.kareem.one/RoyCooperNC/status/2109977624978030795#m",
-    "title": "RT by @SenGillibrand: It’s always great to have President Obama’s support. Visit https://iwillvote.com today and make a plan to vote.",
-    "description": "It’s always great to have President Obama’s support. Visit iwillvote.com today and make a plan to vote. Video",
-    "source_name": "Sen. Kirsten Gillibrand (@SenGillibrand)",
-    "source_type": "twitter",
-    "author": "",
-    "priority": "high",
-    "lang": "en",
-    "flag": "🇺🇸",
-    "lat": 38.8925,
-    "lon": -77.0065,
-    "location": "Capitol Hill, Washington DC",
-    "published_at": "2026-10-13T12:00:41Z",
-    "detected_at": "2026-10-14T13:26:55Z"
-  },
-  {
     "url": "https://nitter.kareem.one/Hamilton4Kansas/status/2109357133527425288#m",
     "title": "RT by @SenGillibrand: I’ve been a Republican. I’ve been a Democrat. Let's bring the best of these two parties together to really solve problems.",
     "description": "I’ve been a Republican. I’ve been a Democrat. Let's bring the best of these two parties together to really solve problems. Video",
@@ -15998,5 +15982,21 @@
     "location": "Capitol Hill, Washington DC",
     "published_at": "2026-12-07T17:32:26Z",
     "detected_at": "2026-12-08T04:52:22Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=8FvyY8Zbutg",
+    "title": "Hear First-Hand Accounts of the Pearl Harbor Attack",
+    "description": "",
+    "source_name": "C-SPAN",
+    "source_type": "youtube",
+    "author": "C-SPAN",
+    "priority": "high",
+    "lang": "en",
+    "flag": "🇺🇸",
+    "lat": 38.8925,
+    "lon": -77.0065,
+    "location": "Capitol Hill, Washington DC",
+    "published_at": "2026-12-08T14:23:40Z",
+    "detected_at": "2026-12-08T17:54:29Z"
   }
 ]
