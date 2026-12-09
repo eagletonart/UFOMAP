@@ -1,21 +1,5 @@
 [
   {
-    "url": "https://nitter.kareem.one/Hamilton4Kansas/status/2109357133527425288#m",
-    "title": "RT by @SenGillibrand: I’ve been a Republican. I’ve been a Democrat. Let's bring the best of these two parties together to really solve problems.",
-    "description": "I’ve been a Republican. I’ve been a Democrat. Let's bring the best of these two parties together to really solve problems. Video",
-    "source_name": "Sen. Kirsten Gillibrand (@SenGillibrand)",
-    "source_type": "twitter",
-    "author": "",
-    "priority": "high",
-    "lang": "en",
-    "flag": "🇺🇸",
-    "lat": 38.8925,
-    "lon": -77.0065,
-    "location": "Capitol Hill, Washington DC",
-    "published_at": "2026-10-11T18:55:05Z",
-    "detected_at": "2026-10-14T13:26:55Z"
-  },
-  {
     "url": "https://nitter.kareem.one/TroyJackson207/status/2109996735590289689#m",
     "title": "RT by @SenGillibrand: It seems like there’s always money for Susan Collins and Donald Trump to give huge tax breaks to their rich billionaire friends. I think that’s insane. As Senate President, I pas",
     "description": "It seems like there’s always money for Susan Collins and Donald Trump to give huge tax breaks to their rich billionaire friends. I think that’s insane. As Senate President, I passed tax cuts for our veterans and our seniors — working with both partie",
@@ -15998,5 +15982,21 @@
     "location": "Capitol Hill, Washington DC",
     "published_at": "2026-12-08T14:23:40Z",
     "detected_at": "2026-12-08T17:54:29Z"
+  },
+  {
+    "url": "https://www.youtube.com/shorts/VYukImfVpcg",
+    "title": "What Did Benjamin Harrison Do As President?",
+    "description": "",
+    "source_name": "C-SPAN",
+    "source_type": "youtube",
+    "author": "C-SPAN",
+    "priority": "high",
+    "lang": "en",
+    "flag": "🇺🇸",
+    "lat": 38.8925,
+    "lon": -77.0065,
+    "location": "Capitol Hill, Washington DC",
+    "published_at": "2026-12-08T20:28:21Z",
+    "detected_at": "2026-12-09T03:28:36Z"
   }
 ]
