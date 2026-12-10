@@ -1,37 +1,5 @@
 [
   {
-    "url": "https://nitter.kareem.one/TroyJackson207/status/2109996735590289689#m",
-    "title": "RT by @SenGillibrand: It seems like there’s always money for Susan Collins and Donald Trump to give huge tax breaks to their rich billionaire friends. I think that’s insane. As Senate President, I pas",
-    "description": "It seems like there’s always money for Susan Collins and Donald Trump to give huge tax breaks to their rich billionaire friends. I think that’s insane. As Senate President, I passed tax cuts for our veterans and our seniors — working with both partie",
-    "source_name": "Sen. Kirsten Gillibrand (@SenGillibrand)",
-    "source_type": "twitter",
-    "author": "",
-    "priority": "high",
-    "lang": "en",
-    "flag": "🇺🇸",
-    "lat": 38.8925,
-    "lon": -77.0065,
-    "location": "Capitol Hill, Washington DC",
-    "published_at": "2026-10-13T13:16:38Z",
-    "detected_at": "2026-10-14T13:26:55Z"
-  },
-  {
-    "url": "https://nitter.kareem.one/SenGillibrand/status/2109997265167474984#m",
-    "title": "This is a CHANGE election, and we have strong Democratic candidates who are fighting for you. Check out these winning debate clips:",
-    "description": "This is a CHANGE election, and we have strong Democratic candidates who are fighting for you. Check out these winning debate clips: Video",
-    "source_name": "Sen. Kirsten Gillibrand (@SenGillibrand)",
-    "source_type": "twitter",
-    "author": "",
-    "priority": "high",
-    "lang": "en",
-    "flag": "🇺🇸",
-    "lat": 38.8925,
-    "lon": -77.0065,
-    "location": "Capitol Hill, Washington DC",
-    "published_at": "2026-10-13T13:18:44Z",
-    "detected_at": "2026-10-14T13:26:55Z"
-  },
-  {
     "url": "https://nitter.kareem.one/dscc/status/2108365347053080820#m",
     "title": "RT by @SenGillibrand: REMINDER: Susan “Concerned” Collins’ vote led directly to the overturning of Roe v. Wade.",
     "description": "REMINDER: Susan “Concerned” Collins’ vote led directly to the overturning of Roe v. Wade. Troy Jackson (@TroyJackson207) Eight years ago this week, Susan Collins voted to confirm Brett Kavanaugh. And when Roe was overturned thanks to her, I sponsored",
@@ -15998,5 +15966,37 @@
     "location": "Capitol Hill, Washington DC",
     "published_at": "2026-12-08T20:28:21Z",
     "detected_at": "2026-12-09T03:28:36Z"
+  },
+  {
+    "url": "https://www.liberationtimes.com/home/ufo-disclosure-act-suffers-fourth-consecutive-setback",
+    "title": "UFO Disclosure Act Suffers Fourth Consecutive Setback",
+    "description": "The UAP Disclosure Act (UAPDA) has again been stripped from the United States’ annual defence bill. It is the fourth year in a row that efforts to enact the legislation in full have fallen short.",
+    "source_name": "Liberation Times",
+    "source_type": "rss",
+    "author": "Christopher Sharp",
+    "priority": "critical",
+    "lang": "en",
+    "flag": "🇬🇧",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "location": "London, UK",
+    "published_at": "2026-12-09T21:37:12Z",
+    "detected_at": "2026-12-10T07:26:14Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=fWWGsoWJ1nY",
+    "title": "Visit the Pre-Prohibition \"Whiskey Capital\"",
+    "description": "",
+    "source_name": "C-SPAN",
+    "source_type": "youtube",
+    "author": "C-SPAN",
+    "priority": "high",
+    "lang": "en",
+    "flag": "🇺🇸",
+    "lat": 38.8925,
+    "lon": -77.0065,
+    "location": "Capitol Hill, Washington DC",
+    "published_at": "2026-12-09T22:10:19Z",
+    "detected_at": "2026-12-10T07:26:14Z"
   }
 ]
