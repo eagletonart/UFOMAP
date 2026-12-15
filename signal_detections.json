@@ -1,21 +1,5 @@
 [
   {
-    "url": "https://nitter.kareem.one/turek4iowa/status/2108293482406121655#m",
-    "title": "RT by @SenGillibrand: Last night, Ashley Hinson made it clear: she won’t protect Iowans’ Social Security. My pledge to Iowans is that I will never support cuts to Social Security.",
-    "description": "Last night, Ashley Hinson made it clear: she won’t protect Iowans’ Social Security. My pledge to Iowans is that I will never support cuts to Social Security. Video",
-    "source_name": "Sen. Kirsten Gillibrand (@SenGillibrand)",
-    "source_type": "twitter",
-    "author": "",
-    "priority": "high",
-    "lang": "en",
-    "flag": "🇺🇸",
-    "lat": 38.8925,
-    "lon": -77.0065,
-    "location": "Capitol Hill, Washington DC",
-    "published_at": "2026-10-08T20:28:31Z",
-    "detected_at": "2026-10-14T13:26:55Z"
-  },
-  {
     "url": "https://nitter.kareem.one/SherrodBrown/status/2108252336548192764#m",
     "title": "RT by @SenGillibrand: Last year, Jon Husted and other self-serving members of Congress made $635 million in stock trades. It’s time we stop this corruption and ban Congressional stock trading.",
     "description": "Last year, Jon Husted and other self-serving members of Congress made $635 million in stock trades. It’s time we stop this corruption and ban Congressional stock trading.",
@@ -15998,5 +15982,21 @@
     "location": "Latin America",
     "published_at": "2026-12-13T04:18:11Z",
     "detected_at": "2026-12-13T15:43:54Z"
+  },
+  {
+    "url": "https://inexplicata.blogspot.com/2026/12/argentina-day-ufo-brought-mar-del-plata.html",
+    "title": "Argentina: The Day a UFO Brought Mar Del Plata to a Standstill",
+    "description": "&nbsp;Source: 0223 (Argentina) Date: 12-dec-2026 By: 0223 Newsroom Argentina: The Day a UFO Brought Mar Del Plata to a Standstill Sightings lasted for over two months, and a photojournalist even managed to capture an image of a flying saucer. The eve",
+    "source_name": "Inexplicata — Hispanic Ufology",
+    "source_type": "rss",
+    "author": "Scott Corrales",
+    "priority": "medium",
+    "lang": "en/es",
+    "flag": "🌎",
+    "lat": 4.5709,
+    "lon": -74.2973,
+    "location": "Latin America",
+    "published_at": "2026-12-14T06:31:34Z",
+    "detected_at": "2026-12-15T04:43:09Z"
   }
 ]
