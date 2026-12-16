@@ -1,37 +1,5 @@
 [
   {
-    "url": "https://nitter.kareem.one/SherrodBrown/status/2108252336548192764#m",
-    "title": "RT by @SenGillibrand: Last year, Jon Husted and other self-serving members of Congress made $635 million in stock trades. It’s time we stop this corruption and ban Congressional stock trading.",
-    "description": "Last year, Jon Husted and other self-serving members of Congress made $635 million in stock trades. It’s time we stop this corruption and ban Congressional stock trading.",
-    "source_name": "Sen. Kirsten Gillibrand (@SenGillibrand)",
-    "source_type": "twitter",
-    "author": "",
-    "priority": "high",
-    "lang": "en",
-    "flag": "🇺🇸",
-    "lat": 38.8925,
-    "lon": -77.0065,
-    "location": "Capitol Hill, Washington DC",
-    "published_at": "2026-10-08T17:45:01Z",
-    "detected_at": "2026-10-14T13:26:55Z"
-  },
-  {
-    "url": "https://nitter.kareem.one/scott_colom/status/2108332603288002611#m",
-    "title": "RT by @SenGillibrand: I’ve traveled across Mississippi, and I keep hearing the same things: everything costs too much, our hospitals are in trouble and Washington is corrupt. Mississippians deserve a ",
-    "description": "I’ve traveled across Mississippi, and I keep hearing the same things: everything costs too much, our hospitals are in trouble and Washington is corrupt. Mississippians deserve a senator who’ll fight for them — and that’s exactly what I’ll do because ",
-    "source_name": "Sen. Kirsten Gillibrand (@SenGillibrand)",
-    "source_type": "twitter",
-    "author": "",
-    "priority": "high",
-    "lang": "en",
-    "flag": "🇺🇸",
-    "lat": 38.8925,
-    "lon": -77.0065,
-    "location": "Capitol Hill, Washington DC",
-    "published_at": "2026-10-08T23:03:58Z",
-    "detected_at": "2026-10-14T13:26:55Z"
-  },
-  {
     "url": "https://nitter.kareem.one/Hamilton4Kansas/status/2107239197467881983#m",
     "title": "RT by @SenGillibrand: Republicans, Democrats, Independents. We're all tired of the chaos and corruption in Washington. I'm running to fix our broken politics. – AH",
     "description": "Republicans, Democrats, Independents. We're all tired of the chaos and corruption in Washington. I'm running to fix our broken politics. – AH",
@@ -15998,5 +15966,37 @@
     "location": "Latin America",
     "published_at": "2026-12-14T06:31:34Z",
     "detected_at": "2026-12-15T04:43:09Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=8lVqe73AQIk",
+    "title": "The Secret Underground Cities Beneath Area 51 | John Lear",
+    "description": "",
+    "source_name": "WEAPONIZED Podcast (Corbell & Knapp)",
+    "source_type": "youtube",
+    "author": "Jeremy Corbell & George Knapp",
+    "priority": "critical",
+    "lang": "en",
+    "flag": "🇺🇸",
+    "lat": 34.0522,
+    "lon": -118.2437,
+    "location": "Los Angeles, CA",
+    "published_at": "2026-12-15T05:45:05Z",
+    "detected_at": "2026-12-16T02:03:44Z"
+  },
+  {
+    "url": "https://www.youtube.com/shorts/XMZa7rAr3uc",
+    "title": "The 2026 High School History Teacher of the Year",
+    "description": "",
+    "source_name": "C-SPAN",
+    "source_type": "youtube",
+    "author": "C-SPAN",
+    "priority": "high",
+    "lang": "en",
+    "flag": "🇺🇸",
+    "lat": 38.8925,
+    "lon": -77.0065,
+    "location": "Capitol Hill, Washington DC",
+    "published_at": "2026-12-15T21:14:53Z",
+    "detected_at": "2026-12-16T02:03:44Z"
   }
 ]
