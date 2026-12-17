@@ -1,21 +1,5 @@
 [
   {
-    "url": "https://nitter.kareem.one/AngieNixon/status/2108566101823021306#m",
-    "title": "RT by @SenGillibrand: We must build a new future for our country. One where every young person has the opportunity to achieve the true American Dream. I have five kids, and I'm going to fight like hel",
-    "description": "We must build a new future for our country. One where every young person has the opportunity to achieve the true American Dream. I have five kids, and I'm going to fight like hell when I get to Washington D.C., for them and for you. #AngieforFlorida ",
-    "source_name": "Sen. Kirsten Gillibrand (@SenGillibrand)",
-    "source_type": "twitter",
-    "author": "",
-    "priority": "high",
-    "lang": "en",
-    "flag": "🇺🇸",
-    "lat": 38.8925,
-    "lon": -77.0065,
-    "location": "Capitol Hill, Washington DC",
-    "published_at": "2026-10-09T14:31:48Z",
-    "detected_at": "2026-10-14T13:26:55Z"
-  },
-  {
     "url": "https://nitter.kareem.one/ChrisPappasNH/status/2107813213618241978#m",
     "title": "RT by @SenGillibrand: I believe that New Hampshire is worth fighting for. That our democracy is worth fighting for. And that our best days are ahead of us.",
     "description": "I believe that New Hampshire is worth fighting for. That our democracy is worth fighting for. And that our best days are ahead of us. Video",
@@ -15998,5 +15982,21 @@
     "location": "Capitol Hill, Washington DC",
     "published_at": "2026-12-16T23:00:34Z",
     "detected_at": "2026-12-17T05:13:55Z"
+  },
+  {
+    "url": "https://www.youtube.com/shorts/EM_WbwL4oTE",
+    "title": "Best of C-SPAN America 250",
+    "description": "",
+    "source_name": "C-SPAN",
+    "source_type": "youtube",
+    "author": "C-SPAN",
+    "priority": "high",
+    "lang": "en",
+    "flag": "🇺🇸",
+    "lat": 38.8925,
+    "lon": -77.0065,
+    "location": "Capitol Hill, Washington DC",
+    "published_at": "2026-12-17T13:00:36Z",
+    "detected_at": "2026-12-17T18:52:24Z"
   }
 ]
