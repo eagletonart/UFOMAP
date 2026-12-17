@@ -1,21 +1,5 @@
 [
   {
-    "url": "https://nitter.kareem.one/ChrisPappasNH/status/2107813213618241978#m",
-    "title": "RT by @SenGillibrand: I believe that New Hampshire is worth fighting for. That our democracy is worth fighting for. And that our best days are ahead of us.",
-    "description": "I believe that New Hampshire is worth fighting for. That our democracy is worth fighting for. And that our best days are ahead of us. Video",
-    "source_name": "Sen. Kirsten Gillibrand (@SenGillibrand)",
-    "source_type": "twitter",
-    "author": "",
-    "priority": "high",
-    "lang": "en",
-    "flag": "🇺🇸",
-    "lat": 38.8925,
-    "lon": -77.0065,
-    "location": "Capitol Hill, Washington DC",
-    "published_at": "2026-10-07T12:40:06Z",
-    "detected_at": "2026-10-14T13:26:55Z"
-  },
-  {
     "url": "https://nitter.kareem.one/RoyCooperNC/status/2107595743632736711#m",
     "title": "RT by @SenGillibrand: As Governor, we got health care to hundreds of thousands of working North Carolinians through Medicaid Expansion. Now, it’s at risk. If you elect me Senator, I’ll do all in my po",
     "description": "As Governor, we got health care to hundreds of thousands of working North Carolinians through Medicaid Expansion. Now, it’s at risk. If you elect me Senator, I’ll do all in my power to protect it. Team Roy Cooper (@TeamCooperNC) Roy Cooper: We live i",
@@ -15998,5 +15982,21 @@
     "location": "Capitol Hill, Washington DC",
     "published_at": "2026-12-17T13:00:36Z",
     "detected_at": "2026-12-17T18:52:24Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=KIqBKduVA44",
+    "title": "Attend the Boston Tea Party Debate",
+    "description": "",
+    "source_name": "C-SPAN",
+    "source_type": "youtube",
+    "author": "C-SPAN",
+    "priority": "high",
+    "lang": "en",
+    "flag": "🇺🇸",
+    "lat": 38.8925,
+    "lon": -77.0065,
+    "location": "Capitol Hill, Washington DC",
+    "published_at": "2026-12-17T20:30:00Z",
+    "detected_at": "2026-12-17T23:26:38Z"
   }
 ]
