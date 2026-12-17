@@ -1,21 +1,5 @@
 [
   {
-    "url": "https://nitter.kareem.one/Hamilton4Kansas/status/2107239197467881983#m",
-    "title": "RT by @SenGillibrand: Republicans, Democrats, Independents. We're all tired of the chaos and corruption in Washington. I'm running to fix our broken politics. – AH",
-    "description": "Republicans, Democrats, Independents. We're all tired of the chaos and corruption in Washington. I'm running to fix our broken politics. – AH",
-    "source_name": "Sen. Kirsten Gillibrand (@SenGillibrand)",
-    "source_type": "twitter",
-    "author": "",
-    "priority": "high",
-    "lang": "en",
-    "flag": "🇺🇸",
-    "lat": 38.8925,
-    "lon": -77.0065,
-    "location": "Capitol Hill, Washington DC",
-    "published_at": "2026-10-05T22:39:09Z",
-    "detected_at": "2026-10-14T13:26:55Z"
-  },
-  {
     "url": "https://nitter.kareem.one/AngieNixon/status/2108566101823021306#m",
     "title": "RT by @SenGillibrand: We must build a new future for our country. One where every young person has the opportunity to achieve the true American Dream. I have five kids, and I'm going to fight like hel",
     "description": "We must build a new future for our country. One where every young person has the opportunity to achieve the true American Dream. I have five kids, and I'm going to fight like hell when I get to Washington D.C., for them and for you. #AngieforFlorida ",
@@ -15998,5 +15982,21 @@
     "location": "Capitol Hill, Washington DC",
     "published_at": "2026-12-15T21:14:53Z",
     "detected_at": "2026-12-16T02:03:44Z"
+  },
+  {
+    "url": "https://www.youtube.com/shorts/n8gp8oJ3JqQ",
+    "title": "This Drum Was Used During the Civil War",
+    "description": "",
+    "source_name": "C-SPAN",
+    "source_type": "youtube",
+    "author": "C-SPAN",
+    "priority": "high",
+    "lang": "en",
+    "flag": "🇺🇸",
+    "lat": 38.8925,
+    "lon": -77.0065,
+    "location": "Capitol Hill, Washington DC",
+    "published_at": "2026-12-16T23:00:34Z",
+    "detected_at": "2026-12-17T05:13:55Z"
   }
 ]
