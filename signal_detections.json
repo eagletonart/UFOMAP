@@ -1,21 +1,5 @@
 [
   {
-    "url": "https://nitter.kareem.one/RoyCooperNC/status/2107595743632736711#m",
-    "title": "RT by @SenGillibrand: As Governor, we got health care to hundreds of thousands of working North Carolinians through Medicaid Expansion. Now, it’s at risk. If you elect me Senator, I’ll do all in my po",
-    "description": "As Governor, we got health care to hundreds of thousands of working North Carolinians through Medicaid Expansion. Now, it’s at risk. If you elect me Senator, I’ll do all in my power to protect it. Team Roy Cooper (@TeamCooperNC) Roy Cooper: We live i",
-    "source_name": "Sen. Kirsten Gillibrand (@SenGillibrand)",
-    "source_type": "twitter",
-    "author": "",
-    "priority": "high",
-    "lang": "en",
-    "flag": "🇺🇸",
-    "lat": 38.8925,
-    "lon": -77.0065,
-    "location": "Capitol Hill, Washington DC",
-    "published_at": "2026-10-06T22:15:57Z",
-    "detected_at": "2026-10-14T13:26:55Z"
-  },
-  {
     "url": "https://nitter.kareem.one/TeamOssoff/status/2108352273063526827#m",
     "title": "RT by @SenGillibrand: Ossoff: You just heard Mike Collins say the tariffs are working. Go buy groceries. No one in this state seriously believes these tariffs are working, Congressman. It's been a dis",
     "description": "Ossoff: You just heard Mike Collins say the tariffs are working. Go buy groceries. No one in this state seriously believes these tariffs are working, Congressman. It's been a disaster. And so has this war. Video",
@@ -15998,5 +15982,21 @@
     "location": "Capitol Hill, Washington DC",
     "published_at": "2026-12-17T20:30:00Z",
     "detected_at": "2026-12-17T23:26:38Z"
+  },
+  {
+    "url": "https://www.youtube.com/shorts/37CRUie8eOM",
+    "title": "What Happened After the Emancipation Proclamation?",
+    "description": "",
+    "source_name": "C-SPAN",
+    "source_type": "youtube",
+    "author": "C-SPAN",
+    "priority": "high",
+    "lang": "en",
+    "flag": "🇺🇸",
+    "lat": 38.8925,
+    "lon": -77.0065,
+    "location": "Capitol Hill, Washington DC",
+    "published_at": "2026-12-18T12:00:33Z",
+    "detected_at": "2026-12-18T12:15:45Z"
   }
 ]
