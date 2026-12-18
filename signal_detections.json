@@ -1,21 +1,5 @@
 [
   {
-    "url": "https://nitter.kareem.one/TeamOssoff/status/2108352273063526827#m",
-    "title": "RT by @SenGillibrand: Ossoff: You just heard Mike Collins say the tariffs are working. Go buy groceries. No one in this state seriously believes these tariffs are working, Congressman. It's been a dis",
-    "description": "Ossoff: You just heard Mike Collins say the tariffs are working. Go buy groceries. No one in this state seriously believes these tariffs are working, Congressman. It's been a disaster. And so has this war. Video",
-    "source_name": "Sen. Kirsten Gillibrand (@SenGillibrand)",
-    "source_type": "twitter",
-    "author": "",
-    "priority": "high",
-    "lang": "en",
-    "flag": "🇺🇸",
-    "lat": 38.8925,
-    "lon": -77.0065,
-    "location": "Capitol Hill, Washington DC",
-    "published_at": "2026-10-09T00:22:07Z",
-    "detected_at": "2026-10-14T13:26:55Z"
-  },
-  {
     "url": "https://nitter.kareem.one/dscc/status/2108338986267595037#m",
     "title": "RT by @SenGillibrand: REMINDER: Mike Rogers took almost $700,000 from the oil and gas industry – then supported the war that is hiking gas prices across Michigan.",
     "description": "REMINDER: Mike Rogers took almost $700,000 from the oil and gas industry – then supported the war that is hiking gas prices across Michigan.",
@@ -15998,5 +15982,21 @@
     "location": "Capitol Hill, Washington DC",
     "published_at": "2026-12-18T12:00:33Z",
     "detected_at": "2026-12-18T12:15:45Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=84A7nSdtdHY",
+    "title": "Tour Andrew Jackson's Hermitage",
+    "description": "",
+    "source_name": "C-SPAN",
+    "source_type": "youtube",
+    "author": "C-SPAN",
+    "priority": "high",
+    "lang": "en",
+    "flag": "🇺🇸",
+    "lat": 38.8925,
+    "lon": -77.0065,
+    "location": "Capitol Hill, Washington DC",
+    "published_at": "2026-12-18T20:00:06Z",
+    "detected_at": "2026-12-18T23:26:43Z"
   }
 ]
