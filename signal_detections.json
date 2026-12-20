@@ -1,21 +1,5 @@
 [
   {
-    "url": "https://nitter.kareem.one/dscc/status/2108338986267595037#m",
-    "title": "RT by @SenGillibrand: REMINDER: Mike Rogers took almost $700,000 from the oil and gas industry – then supported the war that is hiking gas prices across Michigan.",
-    "description": "REMINDER: Mike Rogers took almost $700,000 from the oil and gas industry – then supported the war that is hiking gas prices across Michigan.",
-    "source_name": "Sen. Kirsten Gillibrand (@SenGillibrand)",
-    "source_type": "twitter",
-    "author": "",
-    "priority": "high",
-    "lang": "en",
-    "flag": "🇺🇸",
-    "lat": 38.8925,
-    "lon": -77.0065,
-    "location": "Capitol Hill, Washington DC",
-    "published_at": "2026-10-08T23:29:20Z",
-    "detected_at": "2026-10-14T13:26:55Z"
-  },
-  {
     "url": "https://ufo.com.br/multigerador-de-energia-quantica-e-apresentado-por-dakila-e-desperta-interesse-entre-pesquisadores-de-tecnologias-alternativas/",
     "title": "Multigerador de Energia Quântica é apresentado por Dakila e desperta interesse entre pesquisadores de tecnologias alternativas",
     "description": "Lançamento Multigerador de Energia Quântica - Sede de Dakila / MS &#160; Corguinho (MS) &#8211; A organização Dakila Pesquisas apresentou recentemente um equipamento denominado Multigerador de Energia Quântica, projeto que seus desenvolvedores descre",
@@ -15998,5 +15982,21 @@
     "location": "Capitol Hill, Washington DC",
     "published_at": "2026-12-18T20:00:06Z",
     "detected_at": "2026-12-18T23:26:43Z"
+  },
+  {
+    "url": "https://www.liberationtimes.com/home/more-secretive-than-the-manhattan-project-the-cianavy-office-at-the-centre-of-alleged-undersea-ufo-recoveries",
+    "title": "More Secretive Than the Manhattan Project: The CIA–Navy Office at the Centre of Alleged Undersea UFO Recoveries",
+    "description": "For nearly three decades, the U.S. government would not admit the office existed. The National Underwater Reconnaissance Office (NURO) was set up by the CIA and the Navy in 1969. It was involved in some of the Cold War’s most secret operations beneat",
+    "source_name": "Liberation Times",
+    "source_type": "rss",
+    "author": "Christopher Sharp",
+    "priority": "critical",
+    "lang": "en",
+    "flag": "🇬🇧",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "location": "London, UK",
+    "published_at": "2026-12-20T12:25:36Z",
+    "detected_at": "2026-12-20T14:10:30Z"
   }
 ]
