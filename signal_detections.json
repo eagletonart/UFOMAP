@@ -1,21 +1,5 @@
 [
   {
-    "url": "https://ufo.com.br/multigerador-de-energia-quantica-e-apresentado-por-dakila-e-desperta-interesse-entre-pesquisadores-de-tecnologias-alternativas/",
-    "title": "Multigerador de Energia Quântica é apresentado por Dakila e desperta interesse entre pesquisadores de tecnologias alternativas",
-    "description": "Lançamento Multigerador de Energia Quântica - Sede de Dakila / MS &#160; Corguinho (MS) &#8211; A organização Dakila Pesquisas apresentou recentemente um equipamento denominado Multigerador de Energia Quântica, projeto que seus desenvolvedores descre",
-    "source_name": "Revista UFO Brasil",
-    "source_type": "rss",
-    "author": "Revista UFO",
-    "priority": "high",
-    "lang": "pt-BR",
-    "flag": "🇧🇷",
-    "lat": -15.7801,
-    "lon": -47.9292,
-    "location": "Brazil",
-    "published_at": "2026-10-14T17:12:55Z",
-    "detected_at": "2026-10-14T18:23:24Z"
-  },
-  {
     "url": "https://nitter.kareem.one/rosscoulthart/status/2110142699965906968#m",
     "title": "Our latest REALITY CHECK is with Professor Jeffrey Kripal, host of the new TV series 'Archive X', who has been delving through the archives of Rice University's ARCHIVES OF THE IMPOSSIBLE for some its",
     "description": "Our latest REALITY CHECK is with Professor Jeffrey Kripal, host of the new TV series 'Archive X', who has been delving through the archives of Rice University's ARCHIVES OF THE IMPOSSIBLE for some its most perplexingly mysterious cases: inv.kareem.on",
@@ -15998,5 +15982,21 @@
     "location": "London, UK",
     "published_at": "2026-12-20T12:25:36Z",
     "detected_at": "2026-12-20T14:10:30Z"
+  },
+  {
+    "url": "https://www.liberationtimes.com/home/exclusive-us-military-helicopter-nearly-collided-with-stationary-black-cylinder-uap-army-files-reveal",
+    "title": "Exclusive: U.S. Military Helicopter Nearly Collided With Stationary Black Cylinder UAP, Army Files Reveal",
+    "description": "A U.S. military helicopter came within approximately 15 feet of a motionless black cylinder over New Mexico in September 2025, an object the Army recorded as UAP, according to classified intelligence files released in redacted form and obtained exclu",
+    "source_name": "Liberation Times",
+    "source_type": "rss",
+    "author": "Christopher Sharp",
+    "priority": "critical",
+    "lang": "en",
+    "flag": "🇬🇧",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "location": "London, UK",
+    "published_at": "2026-12-22T19:24:42Z",
+    "detected_at": "2026-12-22T21:17:05Z"
   }
 ]
