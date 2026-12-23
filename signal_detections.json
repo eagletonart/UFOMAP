@@ -1,21 +1,5 @@
 [
   {
-    "url": "https://nitter.kareem.one/rosscoulthart/status/2110142699965906968#m",
-    "title": "Our latest REALITY CHECK is with Professor Jeffrey Kripal, host of the new TV series 'Archive X', who has been delving through the archives of Rice University's ARCHIVES OF THE IMPOSSIBLE for some its",
-    "description": "Our latest REALITY CHECK is with Professor Jeffrey Kripal, host of the new TV series 'Archive X', who has been delving through the archives of Rice University's ARCHIVES OF THE IMPOSSIBLE for some its most perplexingly mysterious cases: inv.kareem.on",
-    "source_name": "Ross Coulthart (@RossCoulthart)",
-    "source_type": "twitter",
-    "author": "",
-    "priority": "critical",
-    "lang": "en",
-    "flag": "🇦🇺",
-    "lat": 40.7128,
-    "lon": -74.006,
-    "location": "New York, NY",
-    "published_at": "2026-10-13T22:56:38Z",
-    "detected_at": "2026-10-14T18:23:24Z"
-  },
-  {
     "url": "https://nitter.kareem.one/shellenberger/status/2109901557819220008#m",
     "title": "RT by @rosscoulthart: Should the Aus government be allowed to censor anything it believes “may cause serious harm” and operate unlimited fake social media accounts?",
     "description": "Should the Aus government be allowed to censor anything it believes “may cause serious harm” and operate unlimited fake social media accounts? Poll 3% — Yes 97% — No 9,697 votes • Final results",
@@ -15998,5 +15982,21 @@
     "location": "London, UK",
     "published_at": "2026-12-22T19:24:42Z",
     "detected_at": "2026-12-22T21:17:05Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=2E8C6PPO5Gk",
+    "title": "Celebrate Christmas During the Civil War",
+    "description": "",
+    "source_name": "C-SPAN",
+    "source_type": "youtube",
+    "author": "C-SPAN",
+    "priority": "high",
+    "lang": "en",
+    "flag": "🇺🇸",
+    "lat": 38.8925,
+    "lon": -77.0065,
+    "location": "Capitol Hill, Washington DC",
+    "published_at": "2026-12-23T16:00:02Z",
+    "detected_at": "2026-12-23T17:05:39Z"
   }
 ]
