@@ -1,37 +1,5 @@
 [
   {
-    "url": "https://nitter.kareem.one/rosscoulthart/status/2109795775345746031#m",
-    "title": "Great to see @jaystratton launching his new book and talking so openly about the reality of retrieved NHI craft/technology.",
-    "description": "Great to see @jaystratton launching his new book and talking so openly about the reality of retrieved NHI craft/technology. Special Report (@SpecialReport) THE DISCLOSURE BATTLE: \"Somebody's wrong. And I think that America's gonna pay the price if th",
-    "source_name": "Ross Coulthart (@RossCoulthart)",
-    "source_type": "twitter",
-    "author": "",
-    "priority": "critical",
-    "lang": "en",
-    "flag": "🇦🇺",
-    "lat": 40.7128,
-    "lon": -74.006,
-    "location": "New York, NY",
-    "published_at": "2026-10-12T23:58:05Z",
-    "detected_at": "2026-10-14T18:23:24Z"
-  },
-  {
-    "url": "https://nitter.kareem.one/rosscoulthart/status/2109751097380524310#m",
-    "title": "Great Q from @MattLaslo. A very senior US politician asserts so-called Chinese drones are able to operate with impunity over a highly sensitive military base, immune to counter-UAS measures. By any me",
-    "description": "Great Q from @MattLaslo . A very senior US politician asserts so-called Chinese drones are able to operate with impunity over a highly sensitive military base, immune to counter-UAS measures. By any measure, this is a huge national security failure…i",
-    "source_name": "Ross Coulthart (@RossCoulthart)",
-    "source_type": "twitter",
-    "author": "",
-    "priority": "critical",
-    "lang": "en",
-    "flag": "🇦🇺",
-    "lat": 40.7128,
-    "lon": -74.006,
-    "location": "New York, NY",
-    "published_at": "2026-10-12T21:00:33Z",
-    "detected_at": "2026-10-14T18:23:24Z"
-  },
-  {
     "url": "https://nitter.kareem.one/rosscoulthart/status/2109748967953285575#m",
     "title": "It’s quite something to hear @ericweinstein warning the world is in a phase as dangerous as the Cuban Missile Crisis because of reckless AI competition, escalating crises in the Middle East & Ukraine…",
     "description": "It’s quite something to hear @ericweinstein warning the world is in a phase as dangerous as the Cuban Missile Crisis because of reckless AI competition, escalating crises in the Middle East & Ukraine… all the while, declaring we humans live in a mana",
@@ -15998,5 +15966,37 @@
     "location": "Latin America",
     "published_at": "2026-12-25T03:28:03Z",
     "detected_at": "2026-12-25T13:21:38Z"
+  },
+  {
+    "url": "https://www.youtube.com/shorts/dnpz0LP83rU",
+    "title": "250th Anniversary of Washington Crossing the Delaware",
+    "description": "",
+    "source_name": "C-SPAN",
+    "source_type": "youtube",
+    "author": "C-SPAN",
+    "priority": "high",
+    "lang": "en",
+    "flag": "🇺🇸",
+    "lat": 38.8925,
+    "lon": -77.0065,
+    "location": "Capitol Hill, Washington DC",
+    "published_at": "2026-12-25T19:00:31Z",
+    "detected_at": "2026-12-25T19:38:41Z"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=bW36RyqhysM",
+    "title": "250th Anniversary of Washington Crossing the Delaware",
+    "description": "",
+    "source_name": "C-SPAN",
+    "source_type": "youtube",
+    "author": "C-SPAN",
+    "priority": "high",
+    "lang": "en",
+    "flag": "🇺🇸",
+    "lat": 38.8925,
+    "lon": -77.0065,
+    "location": "Capitol Hill, Washington DC",
+    "published_at": "2026-12-25T16:00:05Z",
+    "detected_at": "2026-12-25T19:38:41Z"
   }
 ]
