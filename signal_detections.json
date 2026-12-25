@@ -1,21 +1,5 @@
 [
   {
-    "url": "https://nitter.kareem.one/shellenberger/status/2109901557819220008#m",
-    "title": "RT by @rosscoulthart: Should the Aus government be allowed to censor anything it believes “may cause serious harm” and operate unlimited fake social media accounts?",
-    "description": "Should the Aus government be allowed to censor anything it believes “may cause serious harm” and operate unlimited fake social media accounts? Poll 3% — Yes 97% — No 9,697 votes • Final results",
-    "source_name": "Ross Coulthart (@RossCoulthart)",
-    "source_type": "twitter",
-    "author": "",
-    "priority": "critical",
-    "lang": "en",
-    "flag": "🇦🇺",
-    "lat": 40.7128,
-    "lon": -74.006,
-    "location": "New York, NY",
-    "published_at": "2026-10-13T06:58:26Z",
-    "detected_at": "2026-10-14T18:23:24Z"
-  },
-  {
     "url": "https://nitter.kareem.one/disclosureteamx/status/1666085217009008642#m",
     "title": "RT by @rosscoulthart: STATEMENT FROM DAVID GRUSCH - “I took my job very seriously, and early on, I allowed various individuals that alleged they had information to speak their truth as part of my eval",
     "description": "STATEMENT FROM DAVID GRUSCH - “I took my job very seriously, and early on, I allowed various individuals that alleged they had information to speak their truth as part of my evaluation process. I have not been mentored by anyone, and my public disclo",
@@ -15998,5 +15982,21 @@
     "location": "Capitol Hill, Washington DC",
     "published_at": "2026-12-23T16:00:02Z",
     "detected_at": "2026-12-23T17:05:39Z"
+  },
+  {
+    "url": "https://inexplicata.blogspot.com/2026/12/argentina-pilot-witnesses-ufos-over.html",
+    "title": "Argentina: Pilot Witnesses UFOs Over Ezeiza Airport (2026)",
+    "description": "&nbsp;Source: Montevideo Portal Date: Dec 24, 2026 Argentine pilot saw three UFOs moving in a figure-eight pattern over Ezeiza: here is his account UFO sightings have returned to the spotlight following an investigation in Argentina. Two accounts hav",
+    "source_name": "Inexplicata — Hispanic Ufology",
+    "source_type": "rss",
+    "author": "Scott Corrales",
+    "priority": "medium",
+    "lang": "en/es",
+    "flag": "🌎",
+    "lat": 4.5709,
+    "lon": -74.2973,
+    "location": "Latin America",
+    "published_at": "2026-12-24T13:22:01Z",
+    "detected_at": "2026-12-24T23:58:56Z"
   }
 ]
