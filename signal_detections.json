@@ -1,21 +1,5 @@
 [
   {
-    "url": "https://nitter.kareem.one/disclosureteamx/status/1666085217009008642#m",
-    "title": "RT by @rosscoulthart: STATEMENT FROM DAVID GRUSCH - “I took my job very seriously, and early on, I allowed various individuals that alleged they had information to speak their truth as part of my eval",
-    "description": "STATEMENT FROM DAVID GRUSCH - “I took my job very seriously, and early on, I allowed various individuals that alleged they had information to speak their truth as part of my evaluation process. I have not been mentored by anyone, and my public disclo",
-    "source_name": "Ross Coulthart (@RossCoulthart)",
-    "source_type": "twitter",
-    "author": "",
-    "priority": "critical",
-    "lang": "en",
-    "flag": "🇦🇺",
-    "lat": 40.7128,
-    "lon": -74.006,
-    "location": "New York, NY",
-    "published_at": "2023-06-06T14:10:44Z",
-    "detected_at": "2026-10-14T18:23:24Z"
-  },
-  {
     "url": "https://nitter.kareem.one/rosscoulthart/status/2109795775345746031#m",
     "title": "Great to see @jaystratton launching his new book and talking so openly about the reality of retrieved NHI craft/technology.",
     "description": "Great to see @jaystratton launching his new book and talking so openly about the reality of retrieved NHI craft/technology. Special Report (@SpecialReport) THE DISCLOSURE BATTLE: \"Somebody's wrong. And I think that America's gonna pay the price if th",
@@ -15998,5 +15982,21 @@
     "location": "Latin America",
     "published_at": "2026-12-24T13:22:01Z",
     "detected_at": "2026-12-24T23:58:56Z"
+  },
+  {
+    "url": "https://inexplicata.blogspot.com/2026/12/noel-rigau-puerto-ricos-december-1973.html",
+    "title": "Noel Rigau: Puerto Rico's December 1973 Cases",
+    "description": "Normal 0 false false false EN-US X-NONE X-NONE /* Style Definitions */ table.MsoNormalTable {mso-style-name:\"Table Normal\"; mso-tstyle-rowband-size:0; mso-tstyle-colband-size:0; mso-style-noshow:yes; mso-style-priority:99; mso-style-parent:\"\"; mso-pa",
+    "source_name": "Inexplicata — Hispanic Ufology",
+    "source_type": "rss",
+    "author": "Scott Corrales",
+    "priority": "medium",
+    "lang": "en/es",
+    "flag": "🌎",
+    "lat": 4.5709,
+    "lon": -74.2973,
+    "location": "Latin America",
+    "published_at": "2026-12-25T03:28:03Z",
+    "detected_at": "2026-12-25T13:21:38Z"
   }
 ]
