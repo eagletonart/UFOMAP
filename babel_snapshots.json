@@ -1,26 +1,26 @@
 {
   "https://www.armed-services.senate.gov/hearings": {
-    "last_checked": "2026-12-26T12:07:43Z",
-    "hash": "269a0b7aaa595406",
-    "last_changed": "2026-12-26T12:07:43Z"
+    "last_checked": "2026-12-26T21:13:23Z",
+    "hash": "d4f43738cdec4154",
+    "last_changed": "2026-12-26T21:13:23Z"
   },
   "https://intelligence.house.gov/news/": {
-    "last_checked": "2026-12-26T12:07:43Z",
-    "hash": "2d3cabbfae48710a",
-    "last_changed": "2026-12-26T12:07:43Z"
+    "last_checked": "2026-12-26T21:13:23Z",
+    "hash": "e57fa30bfff645c7",
+    "last_changed": "2026-12-26T21:13:23Z"
   },
   "https://catalog.archives.gov/search-within/39?q=UAP+unidentified+aerial": {
-    "last_checked": "2026-12-26T12:07:43Z",
+    "last_checked": "2026-12-26T21:13:23Z",
     "hash": "fb40f4c6768de3e0",
     "last_changed": "2026-12-13T10:51:38Z"
   },
   "https://archive.org/search?query=UAP+declassified+government&mediatype=texts&sort=-publicdate": {
-    "last_checked": "2026-12-26T12:07:43Z",
+    "last_checked": "2026-12-26T21:13:23Z",
     "hash": "90295022bfcf68b1",
     "last_changed": "2026-12-25T03:54:12Z"
   },
   "https://services7.arcgis.com/n1YM8pTrFmm7L4hs/arcgis/rest/services/fuds/FeatureServer/1/query?where=STATE%3D%27nm%27&outFields=FEATURENAME%2CFUDSUNIQUEPROPERTYNUMBER%2CLATITUDE%2CLONGITUDE&f=json&resultRecordCount=100": {
-    "last_checked": "2026-12-26T12:07:43Z",
+    "last_checked": "2026-12-26T21:13:23Z",
     "hash": "e3b27b314cecf83e",
     "last_changed": "2026-10-23T02:35:32Z"
   },
@@ -40,8 +40,8 @@
     "last_changed": "2026-08-28T01:54:55Z"
   },
   "https://www.cia.gov/readingroom/search/site/UAP": {
-    "last_checked": "2026-12-26T12:07:43Z",
-    "hash": "94bb41c0cfdd0d26",
-    "last_changed": "2026-12-26T03:52:07Z"
+    "last_checked": "2026-12-26T21:13:23Z",
+    "hash": "19d04d1b797c0300",
+    "last_changed": "2026-12-26T21:13:23Z"
   }
 }
