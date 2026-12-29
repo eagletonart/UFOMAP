@@ -1,21 +1,5 @@
 [
   {
-    "url": "https://nitter.kareem.one/rosscoulthart/status/2109748967953285575#m",
-    "title": "It’s quite something to hear @ericweinstein warning the world is in a phase as dangerous as the Cuban Missile Crisis because of reckless AI competition, escalating crises in the Middle East & Ukraine…",
-    "description": "It’s quite something to hear @ericweinstein warning the world is in a phase as dangerous as the Cuban Missile Crisis because of reckless AI competition, escalating crises in the Middle East & Ukraine… all the while, declaring we humans live in a mana",
-    "source_name": "Ross Coulthart (@RossCoulthart)",
-    "source_type": "twitter",
-    "author": "",
-    "priority": "critical",
-    "lang": "en",
-    "flag": "🇦🇺",
-    "lat": 40.7128,
-    "lon": -74.006,
-    "location": "New York, NY",
-    "published_at": "2026-10-12T20:52:05Z",
-    "detected_at": "2026-10-14T18:23:24Z"
-  },
-  {
     "url": "https://nitter.kareem.one/DrBeaVillarroel/status/2109682905144299713#m",
     "title": "RT by @rosscoulthart: Double trouble -- our peer-reviewed machine learning/transient paper has also just been published. This is where we clean up the sample and see that the fewer contaminants there ",
     "description": "Double trouble -- our peer-reviewed machine learning/transient paper has also just been published. This is where we clean up the sample and see that the fewer contaminants there are, the stronger the correlation with nukes and the larger the shadow d",
@@ -15998,5 +15982,21 @@
     "location": "Capitol Hill, Washington DC",
     "published_at": "2026-12-25T16:00:05Z",
     "detected_at": "2026-12-25T19:38:41Z"
+  },
+  {
+    "url": "https://inexplicata.blogspot.com/2026/12/argentina-mystery-light-over-tucuman.html",
+    "title": "Argentina: Mystery Light Over Tucumán (2026)",
+    "description": "&nbsp; Source: Contexto (Argentina) Date: 28-dec-2026&nbsp; &nbsp; Argentina: Mystery Light Over Tucumán&nbsp; A mysterious light has once again drawn attention in the skies over Tucumán. This time, the luminous phenomenon was recorded in the town of",
+    "source_name": "Inexplicata — Hispanic Ufology",
+    "source_type": "rss",
+    "author": "Scott Corrales",
+    "priority": "medium",
+    "lang": "en/es",
+    "flag": "🌎",
+    "lat": 4.5709,
+    "lon": -74.2973,
+    "location": "Latin America",
+    "published_at": "2026-12-29T14:37:07Z",
+    "detected_at": "2026-12-29T23:15:53Z"
   }
 ]
