@@ -1,21 +1,5 @@
 [
   {
-    "url": "https://nitter.kareem.one/DrBeaVillarroel/status/2109682905144299713#m",
-    "title": "RT by @rosscoulthart: Double trouble -- our peer-reviewed machine learning/transient paper has also just been published. This is where we clean up the sample and see that the fewer contaminants there ",
-    "description": "Double trouble -- our peer-reviewed machine learning/transient paper has also just been published. This is where we clean up the sample and see that the fewer contaminants there are, the stronger the correlation with nukes and the larger the shadow d",
-    "source_name": "Ross Coulthart (@RossCoulthart)",
-    "source_type": "twitter",
-    "author": "",
-    "priority": "critical",
-    "lang": "en",
-    "flag": "🇦🇺",
-    "lat": 40.7128,
-    "lon": -74.006,
-    "location": "New York, NY",
-    "published_at": "2026-10-12T16:29:35Z",
-    "detected_at": "2026-10-14T18:23:24Z"
-  },
-  {
     "url": "https://nitter.kareem.one/AskaPol_UAP/status/2109027831384522828#m",
     "title": "RT by @rosscoulthart: This claim from Mark Warner is terrifying. 😮 If true, it shows Congress, the Pentagon and White House all failed in their most basic constitutional duty of protecting America.",
     "description": "This claim from Mark Warner is terrifying. 😮 If true, it shows Congress, the Pentagon and White House all failed in their most basic constitutional duty of protecting America. Matt Laslo (@MattLaslo) 🚨 China invaded US airspace, shuttering Langley Ai",
@@ -15998,5 +15982,21 @@
     "location": "Latin America",
     "published_at": "2026-12-29T14:37:07Z",
     "detected_at": "2026-12-29T23:15:53Z"
+  },
+  {
+    "url": "https://www.liberationtimes.com/home/washington-opened-its-ufo-files-in-2026-then-declined-to-comment-on-them",
+    "title": "Washington Opened Its UFO Files in 2026, Then Declined to Comment on Them",
+    "description": "2026 was an unprecedented year for UFO transparency. The U.S. government published hundreds of files on Unidentified Anomalous Phenomena (UAP), but has declined to say what it believes they show.",
+    "source_name": "Liberation Times",
+    "source_type": "rss",
+    "author": "Christopher Sharp",
+    "priority": "critical",
+    "lang": "en",
+    "flag": "🇬🇧",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "location": "London, UK",
+    "published_at": "2026-12-31T20:05:02Z",
+    "detected_at": "2027-01-01T01:16:37Z"
   }
 ]
